@@ -1,0 +1,5 @@
+ extern const unsigned char Pods_TvShow_TvShowUITestsVersionString[];
+ extern const double Pods_TvShow_TvShowUITestsVersionNumber;
+
+ const unsigned char Pods_TvShow_TvShowUITestsVersionString[] __attribute__ ((used)) = "@(#)PROGRAM:Pods_TvShow_TvShowUITests  PROJECT:Pods-1" "\n";
+ const double Pods_TvShow_TvShowUITestsVersionNumber __attribute__ ((used)) = (double)1.;

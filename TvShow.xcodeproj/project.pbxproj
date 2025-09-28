@@ -1,0 +1,776 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B32B0C592FA8330612A78375 /* Pods_TvShow.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A24A6B258B39B92BBB74737 /* Pods_TvShow.framework */; };
+		E0E517BFFC7963FA48F9CF74 /* Pods_TvShowTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F143D80E4B8E950A7B5CDBF5 /* Pods_TvShowTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6345163D2E88971000DF1DD2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6378A5EB2E7AA52B006914AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6378A5F22E7AA52B006914AB;
+			remoteInfo = TvShow;
+		};
+		6378A6022E7AA52E006914AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6378A5EB2E7AA52B006914AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6378A5F22E7AA52B006914AB;
+			remoteInfo = TvShow;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01EB60E98FF9C1A5E1BDE326 /* Pods_TvShow_TvShowUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TvShow_TvShowUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A24A6B258B39B92BBB74737 /* Pods_TvShow.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TvShow.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5460F55CF0CC4A5881402490 /* Pods-TvShow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShow.release.xcconfig"; path = "Target Support Files/Pods-TvShow/Pods-TvShow.release.xcconfig"; sourceTree = "<group>"; };
+		634516372E88971000DF1DD2 /* TvShowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TvShowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		635D4E8C2E852ABC007D08B4 /* TvShow-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "TvShow-Bridging-Header.h"; sourceTree = "<group>"; };
+		6378A5F32E7AA52B006914AB /* TvShow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TvShow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6378A6012E7AA52E006914AB /* TvShowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TvShowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BE7EA96E4B4E341909F8AF5 /* Pods-TvShowTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShowTests.release.xcconfig"; path = "Target Support Files/Pods-TvShowTests/Pods-TvShowTests.release.xcconfig"; sourceTree = "<group>"; };
+		8542403042C6EB0D4C5864D9 /* Pods-TvShowTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShowTests.debug.xcconfig"; path = "Target Support Files/Pods-TvShowTests/Pods-TvShowTests.debug.xcconfig"; sourceTree = "<group>"; };
+		A145AD94AACC1C6502228E84 /* Pods-TvShow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShow.debug.xcconfig"; path = "Target Support Files/Pods-TvShow/Pods-TvShow.debug.xcconfig"; sourceTree = "<group>"; };
+		ACB7131F803803039D5A125A /* Pods-TvShow-TvShowUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShow-TvShowUITests.release.xcconfig"; path = "Target Support Files/Pods-TvShow-TvShowUITests/Pods-TvShow-TvShowUITests.release.xcconfig"; sourceTree = "<group>"; };
+		C94920BA3F526F065656BEBD /* Pods-TvShow-TvShowUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TvShow-TvShowUITests.debug.xcconfig"; path = "Target Support Files/Pods-TvShow-TvShowUITests/Pods-TvShow-TvShowUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		F143D80E4B8E950A7B5CDBF5 /* Pods_TvShowTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TvShowTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		634515F22E88791200DF1DD2 /* Exceptions for "TvShow" folder in "TvShowTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				API/APICall.swift,
+				API/ApiService.swift,
+				API/TMDBServiceProtocol.swift,
+				Features/DetailPage/DetailsView.swift,
+				Features/DetailPage/DetailsVM.swift,
+				Features/Favorites/FavoritesManager.swift,
+				Features/Favorites/FavoritesModalView.swift,
+				Features/HomePage/HomePage.swift,
+				Features/HomePage/HomePageVM.swift,
+				Features/HomePage/MediaCard/MediaCard.swift,
+				Features/Search/SearchModalView.swift,
+				Features/Search/SearchVM.swift,
+				Features/Share/ShareItem.swift,
+				Features/Share/ShareSheet.swift,
+				"Models/Media+Mapping.swift",
+				Models/Movie.swift,
+				Models/TVShow.swift,
+				Models/Video.swift,
+				Services/Mock/MockData.swift,
+				Services/Mock/TMDBServiceMock.swift,
+				Services/TMDBService.swift,
+				Utils/Helper/ImageHelper.swift,
+				Utils/Helper/ServiceHelper.swift,
+				Utils/Helper/VideoProvider.swift,
+				Utils/Models/NetworkError.swift,
+				Utils/Models/ResponseRecords.swift,
+				Utils/View/RatingView.swift,
+				Utils/View/RemoteImageView.swift,
+				Utils/View/Video/VideoPlayerView.swift,
+				Utils/View/Video/WebEmbedView.swift,
+				Utils/View/Video/YoutubePlayerView.swift,
+			);
+			target = 6378A6002E7AA52E006914AB /* TvShowTests */;
+		};
+		634516632E893E1100DF1DD2 /* Exceptions for "TvShow" folder in "TvShowUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Features/Favorites/FavoritesManager.swift,
+				Features/Share/ShareItem.swift,
+				"Models/Media+Mapping.swift",
+				Models/Movie.swift,
+				Models/TVShow.swift,
+				Models/Video.swift,
+				Services/Mock/MockData.swift,
+			);
+			target = 634516362E88971000DF1DD2 /* TvShowUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		634516382E88971000DF1DD2 /* TvShowUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TvShowUITests;
+			sourceTree = "<group>";
+		};
+		6378A5F52E7AA52B006914AB /* TvShow */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				634515F22E88791200DF1DD2 /* Exceptions for "TvShow" folder in "TvShowTests" target */,
+				634516632E893E1100DF1DD2 /* Exceptions for "TvShow" folder in "TvShowUITests" target */,
+			);
+			path = TvShow;
+			sourceTree = "<group>";
+		};
+		6378A6042E7AA52E006914AB /* TvShowTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TvShowTests;
+			sourceTree = "<group>";
+		};
+		6378A60E2E7AA52E006914AB /* TvShowUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TvShowUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		634516342E88971000DF1DD2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5F02E7AA52B006914AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B32B0C592FA8330612A78375 /* Pods_TvShow.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5FE2E7AA52E006914AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0E517BFFC7963FA48F9CF74 /* Pods_TvShowTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		232E542943F6B8FEA02012EB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3A24A6B258B39B92BBB74737 /* Pods_TvShow.framework */,
+				01EB60E98FF9C1A5E1BDE326 /* Pods_TvShow_TvShowUITests.framework */,
+				F143D80E4B8E950A7B5CDBF5 /* Pods_TvShowTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4CA20AEC615AAB1C30D7C697 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A145AD94AACC1C6502228E84 /* Pods-TvShow.debug.xcconfig */,
+				5460F55CF0CC4A5881402490 /* Pods-TvShow.release.xcconfig */,
+				C94920BA3F526F065656BEBD /* Pods-TvShow-TvShowUITests.debug.xcconfig */,
+				ACB7131F803803039D5A125A /* Pods-TvShow-TvShowUITests.release.xcconfig */,
+				8542403042C6EB0D4C5864D9 /* Pods-TvShowTests.debug.xcconfig */,
+				6BE7EA96E4B4E341909F8AF5 /* Pods-TvShowTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		6378A5EA2E7AA52B006914AB = {
+			isa = PBXGroup;
+			children = (
+				635D4E8C2E852ABC007D08B4 /* TvShow-Bridging-Header.h */,
+				6378A5F52E7AA52B006914AB /* TvShow */,
+				6378A6042E7AA52E006914AB /* TvShowTests */,
+				6378A60E2E7AA52E006914AB /* TvShowUITests */,
+				634516382E88971000DF1DD2 /* TvShowUITests */,
+				6378A5F42E7AA52B006914AB /* Products */,
+				4CA20AEC615AAB1C30D7C697 /* Pods */,
+				232E542943F6B8FEA02012EB /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		6378A5F42E7AA52B006914AB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6378A5F32E7AA52B006914AB /* TvShow.app */,
+				6378A6012E7AA52E006914AB /* TvShowTests.xctest */,
+				634516372E88971000DF1DD2 /* TvShowUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		634516362E88971000DF1DD2 /* TvShowUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6345163F2E88971000DF1DD2 /* Build configuration list for PBXNativeTarget "TvShowUITests" */;
+			buildPhases = (
+				634516332E88971000DF1DD2 /* Sources */,
+				634516342E88971000DF1DD2 /* Frameworks */,
+				634516352E88971000DF1DD2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6345163E2E88971000DF1DD2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				634516382E88971000DF1DD2 /* TvShowUITests */,
+			);
+			name = TvShowUITests;
+			packageProductDependencies = (
+			);
+			productName = TvShowUITests;
+			productReference = 634516372E88971000DF1DD2 /* TvShowUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6378A5F22E7AA52B006914AB /* TvShow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6378A6152E7AA52E006914AB /* Build configuration list for PBXNativeTarget "TvShow" */;
+			buildPhases = (
+				E6DBD74070E960B0877051FB /* [CP] Check Pods Manifest.lock */,
+				6378A5EF2E7AA52B006914AB /* Sources */,
+				6378A5F02E7AA52B006914AB /* Frameworks */,
+				6378A5F12E7AA52B006914AB /* Resources */,
+				E567A590B8B0EF952630C007 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6378A5F52E7AA52B006914AB /* TvShow */,
+			);
+			name = TvShow;
+			productName = TvShow;
+			productReference = 6378A5F32E7AA52B006914AB /* TvShow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6378A6002E7AA52E006914AB /* TvShowTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6378A6182E7AA52E006914AB /* Build configuration list for PBXNativeTarget "TvShowTests" */;
+			buildPhases = (
+				9B0C96CA4949AB35DB972031 /* [CP] Check Pods Manifest.lock */,
+				6378A5FD2E7AA52E006914AB /* Sources */,
+				6378A5FE2E7AA52E006914AB /* Frameworks */,
+				6378A5FF2E7AA52E006914AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6378A6032E7AA52E006914AB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6378A6042E7AA52E006914AB /* TvShowTests */,
+			);
+			name = TvShowTests;
+			productName = TvShowTests;
+			productReference = 6378A6012E7AA52E006914AB /* TvShowTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6378A5EB2E7AA52B006914AB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					634516362E88971000DF1DD2 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6378A5F22E7AA52B006914AB;
+					};
+					6378A5F22E7AA52B006914AB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6378A6002E7AA52E006914AB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6378A5F22E7AA52B006914AB;
+					};
+				};
+			};
+			buildConfigurationList = 6378A5EE2E7AA52B006914AB /* Build configuration list for PBXProject "TvShow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6378A5EA2E7AA52B006914AB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6378A5F42E7AA52B006914AB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6378A5F22E7AA52B006914AB /* TvShow */,
+				6378A6002E7AA52E006914AB /* TvShowTests */,
+				634516362E88971000DF1DD2 /* TvShowUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		634516352E88971000DF1DD2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5F12E7AA52B006914AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5FF2E7AA52E006914AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9B0C96CA4949AB35DB972031 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-TvShowTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E567A590B8B0EF952630C007 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TvShow/Pods-TvShow-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TvShow/Pods-TvShow-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n   export RSYNC_RSH=/usr/bin/ssh\n\"${PODS_ROOT}/Target Support Files/Pods-TvShow/Pods-TvShow-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E6DBD74070E960B0877051FB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-TvShow-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		634516332E88971000DF1DD2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5EF2E7AA52B006914AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6378A5FD2E7AA52E006914AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6345163E2E88971000DF1DD2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6378A5F22E7AA52B006914AB /* TvShow */;
+			targetProxy = 6345163D2E88971000DF1DD2 /* PBXContainerItemProxy */;
+		};
+		6378A6032E7AA52E006914AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6378A5F22E7AA52B006914AB /* TvShow */;
+			targetProxy = 6378A6022E7AA52E006914AB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		634516402E88971000DF1DD2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W8ZYKW4UT7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShowUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TvShow;
+			};
+			name = Debug;
+		};
+		634516412E88971000DF1DD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W8ZYKW4UT7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShowUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TvShow;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6378A6132E7AA52E006914AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OBJC_BRIDGING_HEADER = "TvShow-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6378A6142E7AA52E006914AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "TvShow-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		6378A6162E7AA52E006914AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A145AD94AACC1C6502228E84 /* Pods-TvShow.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TvShow/TvShow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		6378A6172E7AA52E006914AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5460F55CF0CC4A5881402490 /* Pods-TvShow.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TvShow/TvShow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		6378A6192E7AA52E006914AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8542403042C6EB0D4C5864D9 /* Pods-TvShowTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TvShow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TvShow";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		6378A61A2E7AA52E006914AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6BE7EA96E4B4E341909F8AF5 /* Pods-TvShowTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 24VB8TW3LM;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.naomie.TvShowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TvShow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TvShow";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6345163F2E88971000DF1DD2 /* Build configuration list for PBXNativeTarget "TvShowUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634516402E88971000DF1DD2 /* Debug */,
+				634516412E88971000DF1DD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6378A5EE2E7AA52B006914AB /* Build configuration list for PBXProject "TvShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6378A6132E7AA52E006914AB /* Debug */,
+				6378A6142E7AA52E006914AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6378A6152E7AA52E006914AB /* Build configuration list for PBXNativeTarget "TvShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6378A6162E7AA52E006914AB /* Debug */,
+				6378A6172E7AA52E006914AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6378A6182E7AA52E006914AB /* Build configuration list for PBXNativeTarget "TvShowTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6378A6192E7AA52E006914AB /* Debug */,
+				6378A61A2E7AA52E006914AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6378A5EB2E7AA52B006914AB /* Project object */;
+}

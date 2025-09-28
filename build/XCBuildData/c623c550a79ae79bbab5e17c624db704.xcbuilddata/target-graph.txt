@@ -1,0 +1,15 @@
+Target dependency graph (7 targets)
+Target 'Pods-TvShowTests' in project 'Pods'
+➜ Explicit dependency on target 'Pods-TvShow' in project 'Pods'
+Target 'Pods-TvShow-TvShowUITests' in project 'Pods'
+➜ Explicit dependency on target 'Kingfisher' in project 'Pods'
+➜ Explicit dependency on target 'youtube-ios-player-helper' in project 'Pods'
+Target 'Pods-TvShow' in project 'Pods'
+➜ Explicit dependency on target 'Kingfisher' in project 'Pods'
+➜ Explicit dependency on target 'youtube-ios-player-helper' in project 'Pods'
+Target 'youtube-ios-player-helper' in project 'Pods'
+➜ Explicit dependency on target 'youtube-ios-player-helper-Assets' in project 'Pods'
+Target 'youtube-ios-player-helper-Assets' in project 'Pods' (no dependencies)
+Target 'Kingfisher' in project 'Pods'
+➜ Explicit dependency on target 'Kingfisher-Kingfisher' in project 'Pods'
+Target 'Kingfisher-Kingfisher' in project 'Pods' (no dependencies)

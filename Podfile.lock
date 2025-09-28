@@ -1,0 +1,20 @@
+PODS:
+  - Kingfisher (8.5.0)
+  - youtube-ios-player-helper (1.0.4)
+
+DEPENDENCIES:
+  - Kingfisher
+  - youtube-ios-player-helper (~> 1.0)
+
+SPEC REPOS:
+  trunk:
+    - Kingfisher
+    - youtube-ios-player-helper
+
+SPEC CHECKSUMS:
+  Kingfisher: ff0d31a1f07bdff6a1ebb3ba08b8e6e567b6500c
+  youtube-ios-player-helper: e9b97535e816db3152179d84d999bc1807ecd689
+
+PODFILE CHECKSUM: 66cec20dea91dae530b94ec8968be9c3ccf878f3
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/naomiemimouni/Desktop/Projets/IOS/Autre/TvShow/build/Release-iphoneos/Kingfisher/Kingfisher.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/naomiemimouni/Desktop/Projets/IOS/Autre/TvShow/build/Pods.build/Release-iphoneos/Kingfisher.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/naomiemimouni/Desktop/Projets/IOS/Autre/TvShow/build/Release-iphoneos/Kingfisher/Kingfisher.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "Kingfisher-Swift.h",
+      "external-contents": "/Users/naomiemimouni/Desktop/Projets/IOS/Autre/TvShow/build/Pods.build/Release-iphoneos/Kingfisher.build/unextended-interface-header.h",
+    }]
+  }]
+}

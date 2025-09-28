@@ -1,0 +1,64 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : false,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e987add8fbbd12553af2fc6f71a250cc7d9"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e980731ffa1cda189f292e362abc7db110f"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e981d4af0354d4970c74a75ebe04ffb4cd9"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e98f627314d04c6a02e820c74bc15c8bb87"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e986b6a0495c9fc8f379d262048401a47d0"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e98c2df01450126720ea63bbe153fa61117"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e98ff390ffb870992ac6980da8625a27108"
+    }
+  ],
+  "containerPath" : "/Users/naomiemimouni/Desktop/Projets/IOS/Autre/TvShow/Pods/Pods.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/naomiemimouni/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/naomiemimouni/Library/Developer/Xcode/DerivedData/Pods-acpkmkrydgmslagvcmjozdiicaba/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/naomiemimouni/Library/Developer/Xcode/DerivedData/Pods-acpkmkrydgmslagvcmjozdiicaba/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Release",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : true,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : false
+}

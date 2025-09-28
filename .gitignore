@@ -1,0 +1,21 @@
+//
+//  .gitignore
+//  
+//
+//  Created by Naomie Mimouni on 28/09/2025.
+//
+
+# Xcode
+DerivedData/
+*.xcworkspace
+*.xcuserstate
+
+# CocoaPods
+Pods/
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# Carthage
+Carthage/Build/
